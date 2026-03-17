@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="Ubuntu Local (82ef39fe-8a55-49f0-902b-7ade096e2707)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/concurrentMemoryPool" local="$PROJECT_DIR$" />
+          </mappings>
+          <excludedPaths>
+            <excludedPath local="true" path="$PROJECT_DIR$/cmake-build-debug" />
+            <excludedPath local="true" path="$PROJECT_DIR$/cmake-build-release" />
+          </excludedPaths>
+        </serverdata>
+      </paths>
+      <paths name="vlab.ustc.edu.cn (9d7ec787-fee0-4496-9849-a2c4d6f7d0d3)">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/tmp.6FxTnEv8di/concurrentMemoryPool" local="$PROJECT_DIR$" />
+          </mappings>
+          <excludedPaths>
+            <excludedPath local="true" path="$PROJECT_DIR$/cmake-build-debug" />
+            <excludedPath local="true" path="$PROJECT_DIR$/cmake-build-release" />
+          </excludedPaths>
+        </serverdata>
+      </paths>
+    </serverData>
+  </component>
+</project>
